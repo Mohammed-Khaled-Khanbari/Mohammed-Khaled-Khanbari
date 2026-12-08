@@ -15,21 +15,21 @@
   <rect x="28" y="31" width="8" height="8" rx="2" fill="#EB5E34"/>
   <text x="46" y="40" class="mono" font-size="12" letter-spacing="2.4" fill="#D9A56B">LANGUAGES</text>
   <clipPath id="bar"><rect x="28" y="62" width="464" height="12" rx="6"/></clipPath>
-  <g clip-path="url(#bar)" class="grow"><rect x="28.00" y="62" width="299.73" height="12" fill="#EB5E34"/><rect x="327.23" y="62" width="64.47" height="12" fill="#F2895F"/><rect x="391.20" y="62" width="53.67" height="12" fill="#D9A56B"/><rect x="444.37" y="62" width="27.33" height="12" fill="#B9774A"/><rect x="471.20" y="62" width="15.10" height="12" fill="#8E5B3E"/><rect x="485.80" y="62" width="6.70" height="12" fill="#6A4636"/></g>
+  <g clip-path="url(#bar)" class="grow"><rect x="28.00" y="62" width="299.34" height="12" fill="#EB5E34"/><rect x="326.84" y="62" width="64.83" height="12" fill="#F2895F"/><rect x="391.17" y="62" width="53.59" height="12" fill="#D9A56B"/><rect x="444.26" y="62" width="27.33" height="12" fill="#B9774A"/><rect x="471.09" y="62" width="15.22" height="12" fill="#8E5B3E"/><rect x="485.80" y="62" width="6.70" height="12" fill="#6A4636"/></g>
   <g class="fade" style="animation-delay:0.2s">
     <circle cx="34" cy="107" r="6" fill="#EB5E34"/>
     <text x="50" y="112" class="sans" font-size="15" fill="#FBEFE3">C#</text>
-    <text x="248" y="112" text-anchor="end" class="mono" font-size="13" fill="#B9A79A">64.5%</text>
+    <text x="248" y="112" text-anchor="end" class="mono" font-size="13" fill="#B9A79A">64.4%</text>
   </g>
   <g class="fade" style="animation-delay:0.26s">
     <circle cx="274" cy="107" r="6" fill="#F2895F"/>
     <text x="290" y="112" class="sans" font-size="15" fill="#FBEFE3">TypeScript</text>
-    <text x="488" y="112" text-anchor="end" class="mono" font-size="13" fill="#B9A79A">13.8%</text>
+    <text x="488" y="112" text-anchor="end" class="mono" font-size="13" fill="#B9A79A">13.9%</text>
   </g>
   <g class="fade" style="animation-delay:0.32s">
     <circle cx="34" cy="143" r="6" fill="#D9A56B"/>
     <text x="50" y="148" class="sans" font-size="15" fill="#FBEFE3">CSS</text>
-    <text x="248" y="148" text-anchor="end" class="mono" font-size="13" fill="#B9A79A">11.5%</text>
+    <text x="248" y="148" text-anchor="end" class="mono" font-size="13" fill="#B9A79A">11.4%</text>
   </g>
   <g class="fade" style="animation-delay:0.38s">
     <circle cx="274" cy="143" r="6" fill="#B9774A"/>
@@ -39,7 +39,7 @@
   <g class="fade" style="animation-delay:0.44s">
     <circle cx="34" cy="179" r="6" fill="#8E5B3E"/>
     <text x="50" y="184" class="sans" font-size="15" fill="#FBEFE3">SCSS</text>
-    <text x="248" y="184" text-anchor="end" class="mono" font-size="13" fill="#B9A79A">3.1%</text>
+    <text x="248" y="184" text-anchor="end" class="mono" font-size="13" fill="#B9A79A">3.2%</text>
   </g>
   <g class="fade" style="animation-delay:0.5s">
     <circle cx="274" cy="179" r="6" fill="#6A4636"/>
